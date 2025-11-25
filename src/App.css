@@ -1,0 +1,7 @@
+/* Most styles are handled by Tailwind classes in App.jsx and index.css.
+  You can add custom overrides here if necessary.
+*/
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
